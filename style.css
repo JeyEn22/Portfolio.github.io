@@ -700,6 +700,62 @@ blockquote {
     font-size: 1.05rem;
 }
 
+/* Other Skills Section */
+
+.other-skills > .wrap > h2 {
+    margin-bottom: 20px;
+    color: var(--muted);
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: 0;
+}
+
+.other-skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.other-skills-card {
+    padding: 22px 24px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--surface);
+}
+
+.other-skills-card h3 {
+    margin: 0 0 12px;
+    font-family: var(--display);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.other-skills-card ul {
+    display: grid;
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.other-skills-card li {
+    position: relative;
+    padding-left: 18px;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.other-skills-card li::before {
+    position: absolute;
+    top: 0.68em;
+    left: 0;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+    content: "";
+}
+
 /* Education Section */
 
 .edu-layout {
@@ -980,7 +1036,8 @@ footer a {
 
     .feature,
     .path,
-    .edu-layout {
+    .edu-layout,
+    .other-skills-grid {
         grid-template-columns: 1fr;
     }
 
